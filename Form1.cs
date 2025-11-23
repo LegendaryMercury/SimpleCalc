@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Drawing.Printing;
 using System.Drawing.Text;
 using System.Linq;
 using System.Text;
@@ -11,10 +12,14 @@ using System.Windows.Forms;
 
 namespace BasicCalculator
 {
+    //Lets update our program to add more numbers!
     public partial class BasicCalculator : Form
     {
         public int NumberVar;
+        public int Runningtotal;
         public string Operation;
+
+        /* This isnt the best method, but the one we will use. */
 
         public BasicCalculator()
         {
